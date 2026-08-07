@@ -74,7 +74,7 @@ npm install
 truffle migrate --reset
 ```
 
-👉 Copy the deployed **contract address**
+Copy the deployed **contract address**
 
 
 ### 5. Configure MetaMask
@@ -130,8 +130,12 @@ http://127.0.0.1:5500/src/index.html
 **Rachabattuni Sai Sindhu**
 MCA Student
 
+**Reddy Akkamma Chandana**
+MCA Student 
 
 
-## 📜 License
+
+
+##  License
 
 This project is developed for academic purposes.
